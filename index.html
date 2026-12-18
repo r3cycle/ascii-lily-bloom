@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#03060a">
+    <meta
+      name="description"
+      content="A lily bouquet grows and blooms in animated braille dot art."
+    >
+    <title>ASCII Lily Bloom</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="stage">
+      <canvas
+        id="bloom"
+        aria-label="Animated lily bouquet made from colorful braille dots"
+      ></canvas>
+
+      <nav class="controls" aria-label="Animation controls">
+        <button id="restart" type="button" aria-label="Grow a new bouquet" title="New bouquet (Space)">
+          <span aria-hidden="true">↻</span>
+        </button>
+        <button id="fullscreen" type="button" aria-label="Enter fullscreen" title="Fullscreen (F)">
+          <span aria-hidden="true">⛶</span>
+        </button>
+        <button id="screenshot" type="button" aria-label="Save screenshot" title="Save screenshot (S)">
+          <span aria-hidden="true">▣</span>
+        </button>
+        <button id="braille" type="button" aria-label="Download braille text" title="Save braille text (T)">
+          <span aria-hidden="true">⠿</span>
+        </button>
+      </nav>
+
+      <p class="hint">SPACE new bouquet <span>·</span> F fullscreen <span>·</span> S image <span>·</span> T braille</p>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

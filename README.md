@@ -3,13 +3,11 @@
 # ASCII Lily Bloom
 
 A lily bouquet that grows, blooms and sways in braille dot art<br>
-Written in Python with pygame
+An animated browser app made with JavaScript and Canvas
 
 <br>
 
-![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-4084FF?style=for-the-badge&logo=python&logoColor=white)
-![pygame](https://img.shields.io/badge/pygame-2.1%2B-4EB65C?style=for-the-badge)
-![numpy](https://img.shields.io/badge/numpy-1.21%2B-FF8C1E?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-Canvas-4084FF?style=for-the-badge&logo=javascript&logoColor=white)
 [![by @lumeirene](https://img.shields.io/badge/by-%40lumeirene-E091B5?style=for-the-badge&labelColor=000000)](https://github.com/lumeirene)
 
 <br>
@@ -36,27 +34,11 @@ You don't need a special font
 
 <br>
 
-## 🫧 Quick start
+## 🫧 Run in a browser
 
-You need **Python 3.9 or newer**<br>
-On Windows, tick **Add Python to PATH** when you install it
+Open `index.html` in a browser, or deploy this repository to Vercel as a static site. No build command or output directory is required; the site entry point is in the repository root.
 
-```bash
-git clone https://github.com/lumeirene/ascii-lily-bloom.git
-cd ascii-lily-bloom
-pip install -r requirements.txt
-python lily_bloom.py
-```
-
-On macOS or Linux, type `python3` instead of `python`
-
-To start with another window size:
-
-```bash
-python lily_bloom.py --size 800x500
-```
-
-**Using VS Code?** Install the Python extension, open the folder and press **F5**
+For Vercel, import the GitHub repository and use the **Other** framework preset. Leave the build command empty and set the output directory to `.` if Vercel asks for one.
 
 <br>
 
@@ -65,34 +47,30 @@ python lily_bloom.py --size 800x500
 | Key | What it does |
 |:---:|---|
 | `Space` | Grow a new bouquet |
-| `+` / `-` | Make the window bigger / smaller |
+| `+` / `-` | Zoom in / out |
 | `F` or `F11` | Fullscreen on / off |
 | `S` | Save a screenshot (PNG) |
-| `T` | Save the frame as braille text you can paste anywhere |
-| `Esc` / `Q` | Quit |
+| `T` | Save the frame as braille text |
+| `Esc` | Exit fullscreen |
 
-You can also drag the window edge and the bouquet resizes to fit<br>
-Saved files go into a `screenshots/` folder
+Saved screenshots and braille text are downloaded by your browser.
 
 <br>
 
 ## 🫧 Make it yours
 
-Open `lily_bloom.py` and look at the top of the file<br>
-Each setting there has a short comment<br>
+Open `app.js` and look near the top of the file<br>
+The bouquet, colors, and animation timing are configured there<br>
 Good ones to try first:
 
 | Setting | What it changes |
 |---|---|
-| `PALETTE` | All the colors |
-| `LILY_COLORS` | How many lilies are white and how many are blue |
+| `COLORS` | The flower, stem, and butterfly colors |
 | `BOUQUET` | Where each flower sits and which way it faces |
-| `WIND_STRENGTH` | How hard the wind blows |
-| `GROW_TIME` / `BLOOM_TIME` | How fast the lilies grow and open |
-| `INTRO` | Butterfly intro on or off |
-| `SPARKLES` | Number of floating specks in the background |
+| `STEM_GROW_TIME` / `BLOOM_TIME` | How fast the lilies grow and open |
+| `HOLD_TIME` | How long the full bouquet stays on screen |
 
-**Running slow?** Make the window smaller, set `GLOW = False`, or lower `MAX_RENDER_PIXELS`
+The canvas scales to the browser window and caps its render resolution to keep animation smooth.
 
 <br>
 
