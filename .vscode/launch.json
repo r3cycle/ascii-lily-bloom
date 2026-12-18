@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run ASCII Lily Bloom",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/lily_bloom.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
